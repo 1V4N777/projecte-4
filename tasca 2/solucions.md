@@ -1,3 +1,5 @@
+#  Solucions de la Tasca 2 — Gestió de versions amb Git
+
 **1. Configuració inicial amb IP estàtica**  
 A la captura es veu el fitxer `00-installer-config.yaml` mentre configura la interfície `enp0s3` amb una adreça IP estàtica: `192.168.1.100/24`, la porta d'enllaç `192.168.1.1` i el servidor DNS `192.168.1.1`. Després, el canvi es prepara i es crea el commit anomenat «feat: configura IP estatica per a enp0s3».
 
