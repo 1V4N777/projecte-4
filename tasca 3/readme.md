@@ -1,20 +1,29 @@
 # Tasca 3 — Prova de validació Git i GitHub
 
-**Projecte:** Projecte 4: prova validació Git i GitHub  
-**Dossier de treball:** `tasca 3/`  
-**Puntuació total:** **10 punts**
+| Informació | Detall |
+|---|---|
+| Projecte | Projecte 4: prova de validació Git i GitHub |
+| Dossier de treball | `tasca 3/` |
+| Puntuació total | **10 punts** |
+| Forma de treball | Local amb Git i publicació remota a GitHub |
 
-> Aquesta tasca avalua la teva capacitat per crear un repositori, treballar localment amb Git, documentar el procés i publicar els resultats a GitHub.
+> **Objectiu:** crear i configurar un repositori, practicar el flux de treball amb Git, documentar els canvis i publicar una còpia actualitzada a GitHub.
 
----
+## Índex ràpid
 
-## Índex
+| Apartat | Contingut | Punts |
+|---|---|---:|
+| [Bloc 1](#bloc-1--inicialització-i-flux-de-treball-local) | Inicialització, identitat i repositori local | 3 |
+| [Bloc 2](#bloc-2--edició-en-format-markdown) | Edició i commit en format Markdown | 2,5 |
+| [Bloc 3](#bloc-3--gestió-de-lhistorial-i-canvis-locals) | Historial, comparació i revert | 3,5 |
+| [Bloc 4](#bloc-4--publicació-a-github) | Publicació i verificació remota | 1 |
 
-1. [Bloc 1 — Inicialització i flux de treball local](#bloc-1--inicialització-i-flux-de-treball-local)
-2. [Bloc 2 — Edició en format Markdown](#bloc-2--edició-en-format-markdown)
-3. [Bloc 3 — Gestió de l'historial i canvis locals](#bloc-3--gestió-de-lhistorial-i-canvis-locals)
-4. [Bloc 4 — Publicació a GitHub](#bloc-4--publicació-a-github)
-5. [Lliurament](#lliurament)
+## Com treballar
+
+1. Completa els blocs en l'ordre indicat.
+2. Marca les caselles quan acabis cada acció.
+3. Desa totes les evidències a la carpeta `img`.
+4. Comprova els commits i les captures abans de lliurar.
 
 ---
 
@@ -36,10 +45,14 @@
 
 ### Professors col·laboradors
 
-| Classe | Usuaris de GitHub |
-|---|---|
-| **SMX 2n A** | `cfugarolas`, `iboschmi` |
-| **SMX 2n B** | `carlesalonso`, `CR1stiancom` |
+| Grup | Professor | Usuari de GitHub | Acció |
+|---|---|---|---|
+| SMX 2n A | Professor 1 | `cfugarolas` | Afegir com a col·laborador |
+| SMX 2n A | Professor 2 | `iboschmi` | Afegir com a col·laborador |
+| SMX 2n B | Professor 1 | `carlesalonso` | Afegir com a col·laborador |
+| SMX 2n B | Professor 2 | `CR1stiancom` | Afegir com a col·laborador |
+
+> Tria les files corresponents al teu grup i conserva la visibilitat privada del repositori.
 
 - [ ] Clona el repositori al teu ordinador.
 - [ ] Obre la carpeta clonada amb Visual Studio Code.
@@ -69,9 +82,11 @@ git config --list | Select-String "user"
 
 ### Comprovació
 
-- [ ] El nom i els cognoms són correctes.
-- [ ] El correu pertany al domini `@mataro.epiaedu.cat`.
-- [ ] La captura mostra tant la comanda com el resultat.
+| Requisit | Com validar-lo | Estat |
+|---|---|:---:|
+| Nom i cognoms | Apareixen al resultat de `git config` | [ ] |
+| Correu institucional | El domini acaba en `@mataro.epiaedu.cat` | [ ] |
+| Evidència | La captura inclou la comanda i el resultat | [ ] |
 
 ### Evidència obligatòria
 
@@ -277,6 +292,24 @@ Considera que l'última modificació és errònia i cal eliminar-ne els efectes 
 
 ---
 
+# Resum de la prova
+
+| Element | Nom | Requisit |
+|---|---|---|
+| Repositori | `prova-git` | Nom exacte i visibilitat privada |
+| Documentació | `README.md` | Quatre blocs i nom i cognoms |
+| Evidències | `img/` | Captures guardades dins el repositori |
+
+### Checklist final de l'estructura
+
+- [ ] El repositori té el nom correcte.
+- [ ] El `README.md` conté el títol indicat.
+- [ ] El nom i els cognoms estan emplenats.
+- [ ] Apareixen els quatre subtítols dels blocs.
+- [ ] Existeix una carpeta `img` amb permisos i ruta correctes.
+
+---
+
 # Lliurament
 
 En acabar la prova:
@@ -290,3 +323,14 @@ En acabar la prova:
 - [ ] Lliura l'enllaç a la plataforma **Moodle**.
 
 > Abans d'entregar, comprova que Moodle i els docents poden accedir mitjançant els permisos de col·laborador corresponents.
+
+---
+
+# Accions i evidències del Bloc 3
+
+| Acció | Operació | Evidència que cal lliurar |
+|---|---|---|
+| Revisar l'historial | Obrir el commit inicial a Git Graph | Captura amb el commit i els fitxers seleccionats |
+| Registrar un canvi | Modificar i fer commit del subtítol del Bloc 2 | Captura de la comparació visual |
+| Crear un canvi temporal | Afegir la línia temporal i fer commit | Captura de Git Graph amb el commit temporal |
+| Revertir el canvi | Crear un nou commit d'inversió amb `git revert` | Captura amb els commits temporal i d'inversió |
