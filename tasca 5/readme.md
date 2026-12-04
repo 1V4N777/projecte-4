@@ -133,3 +133,10 @@ La resposta ha d'incloure:
 - Les proves periòdiques de recuperació.
 - Les possibles contingències i el pla alternatiu.
 
+---
+
+## Fases de la tasca
+
+- [Fase individual](fase%20individual.md)
+- [Fase grupal](fasegrupal.md)
+

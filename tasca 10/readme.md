@@ -218,3 +218,9 @@ Puja a la carpeta `tasca 10/` del repositori:
 - [ ] El nom i els membres del grup apareixen a l'informe.
 - [ ] S'ha incorporat l'arxiu del informe al repositori.
 - [ ] Els alumnes han revisat l'ortografia i l'argumentació.
+
+---
+
+## Informe
+
+- [Consulta l'informe de la Tasca 10](informe.md)

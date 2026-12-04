@@ -13,3 +13,9 @@ Crear un tauler Kanban compartit amb Microsoft Planner per organitzar, repartir 
 6. Quan una tasca estigui acabada, moure-la a **Finalitzada** i registrar la data real de finalització.
 7. Actualitzar diàriament l'estat de les tasques segons el progrés del projecte.
 
+---
+
+## Kanban
+
+- [Consulta el Kanban de la Tasca 1](kanban.md)
+

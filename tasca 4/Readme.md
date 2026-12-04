@@ -32,3 +32,9 @@ S'ha d'utilitzar Windows 11 per demostrar les configuracions possibles mitjança
   - **Resiliència de mirall triple:** afegir els discos de 10 GB que siguin necessaris.
 
 - **Demostració de la gestió:** mostrar com es visualitza l'estat dels discos i del grup d'emmagatzematge des de la consola de gestió de Windows, simulant la facilitat de manteniment.
+
+---
+
+## Solució
+
+- [Consulta la solució de la part 1](soluciopart1.md)

@@ -334,3 +334,9 @@ En acabar la prova:
 | Registrar un canvi | Modificar i fer commit del subtítol del Bloc 2 | Captura de la comparació visual |
 | Crear un canvi temporal | Afegir la línia temporal i fer commit | Captura de Git Graph amb el commit temporal |
 | Revertir el canvi | Crear un nou commit d'inversió amb `git revert` | Captura amb els commits temporal i d'inversió |
+
+---
+
+## Consulta relacionats
+
+- [Solucions](../tasca%202/solucions.md)

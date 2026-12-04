@@ -60,3 +60,9 @@ S'ha de lliurar un **PDF** que inclogui:
 > La pràctica inclou una auditoria pràctica independent del document lliurat. El professor verificarà el funcionament real del servei.
 
 Si el sistema no funciona o no compleix aproximadament els requisits establerts, **l'activitat quedarà suspesa**.
+
+---
+
+## Solució
+
+- [Consulta la solució de la Tasca 9](solucio%20tasca%209.md)
