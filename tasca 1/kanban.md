@@ -19,3 +19,12 @@
 
 # captura del kanban  del divendres 27 #
 ![alt imgage](img/setmana%203.png)
+
+# captura del kanban  del divendres 4 #
+![alt imgage](img/setmana%204.png)
+
+# captura del kanban grafic membres #
+![alt imgage](img/captura%20grafic%20membres.png)
+
+# captura del kanban grafic estat #
+![alt imgage](img/captura%20grafic%20estat.png)
